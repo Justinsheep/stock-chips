@@ -1,0 +1,3181 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-22T06:10+08:00",
+ "tradingDays": [
+  "2026-12-21",
+  "2026-12-18",
+  "2026-12-17",
+  "2026-12-16",
+  "2026-12-15"
+ ],
+ "tdccWeek": "2026-12-18",
+ "tdccPrevWeek": "2026-12-11",
+ "marginPending": [],
+ "universe": {
+  "上市": 368,
+  "上櫃": 146
+ },
+ "indices": {
+  "上市": {
+   "name": "加權指數",
+   "close": 39520.69,
+   "chg": 1083.31,
+   "chgPct": 2.82
+  },
+  "上櫃": {
+   "name": "櫃買指數",
+   "close": 304.8,
+   "chg": 4.64,
+   "chgPct": 1.55
+  }
+ },
+ "weak": {
+  "上市": {
+   "weak": false,
+   "signals": {
+    "indexDrop": false,
+    "fiSell": false,
+    "fewBuyers": false
+   },
+   "indexChgPct": 2.82,
+   "fiAmount": 522.2,
+   "buyRatio": 0.595
+  },
+  "上櫃": {
+   "weak": false,
+   "signals": {
+    "indexDrop": false,
+    "fiSell": true,
+    "fewBuyers": false
+   },
+   "indexChgPct": 1.55,
+   "fiAmount": -13.8,
+   "buyRatio": 0.425
+  }
+ },
+ "weights": {
+  "inst1": 25,
+  "inst5": 25,
+  "streak": 10,
+  "margin": 15,
+  "big": 25
+ },
+ "filters": {
+  "minAvgLots": 1000,
+  "minPrice": 10,
+  "lookback": 5
+ },
+ "picks": [
+  {
+   "code": "2451",
+   "name": "創見",
+   "market": "上市",
+   "close": 280.5,
+   "chgPct": 7.68,
+   "volume": 13845,
+   "avgVol": 7298,
+   "instNet": 6192,
+   "foreignNet": -900,
+   "trustNet": 7025,
+   "dealerNet": 67,
+   "inst5d": 8743,
+   "foreignStreak": 0,
+   "trustStreak": 5,
+   "marginChg": -24,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.9,
+    "inst5": 24.3,
+    "streak": 9.3,
+    "margin": 10.2,
+    "big": 25.0
+   },
+   "bigPct": 69.89,
+   "bigChg": 1.21,
+   "score": 93.7,
+   "rank": 1,
+   "tags": [
+    "投信連買5日",
+    "大戶增持",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 6,192 張(外資 -900、投信 +7,025);投信連買 5 日;近 5 日法人累計 +8,743 張;千張大戶持股 69.89%,較前一週增加 1.21 個百分點;融資減少 24 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 288.5
+   }
+  },
+  {
+   "code": "2548",
+   "name": "華固",
+   "market": "上市",
+   "close": 107.0,
+   "chgPct": 0.47,
+   "volume": 8153,
+   "avgVol": 7373,
+   "instNet": 2257,
+   "foreignNet": -1719,
+   "trustNet": 3930,
+   "dealerNet": 46,
+   "inst5d": 8514,
+   "foreignStreak": 0,
+   "trustStreak": 4,
+   "marginChg": -160,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.0,
+    "inst5": 24.1,
+    "streak": 8.6,
+    "margin": 13.2,
+    "big": 22.1
+   },
+   "bigPct": 40.89,
+   "bigChg": 0.77,
+   "score": 90.0,
+   "rank": 2,
+   "tags": [
+    "投信連買4日",
+    "大戶增持",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 2,257 張(外資 -1,719、投信 +3,930);投信連買 4 日;近 5 日法人累計 +8,514 張;千張大戶持股 40.89%,較前一週增加 0.77 個百分點;融資減少 160 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 110.0
+   }
+  },
+  {
+   "code": "6285",
+   "name": "啟碁",
+   "market": "上市",
+   "close": 277.0,
+   "chgPct": 9.92,
+   "volume": 49496,
+   "avgVol": 38953,
+   "instNet": 14972,
+   "foreignNet": 8679,
+   "trustNet": 5479,
+   "dealerNet": 814,
+   "inst5d": 37615,
+   "foreignStreak": 3,
+   "trustStreak": 5,
+   "marginChg": 281,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.2,
+    "inst5": 23.4,
+    "streak": 9.9,
+    "margin": 6.9,
+    "big": 25.0
+   },
+   "bigPct": 57.26,
+   "bigChg": 2.25,
+   "score": 88.4,
+   "rank": 3,
+   "tags": [
+    "投信連買5日",
+    "外資連買3日",
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 14,972 張(外資 +8,679、投信 +5,479);外資連買 3 日;投信連買 5 日;近 5 日法人累計 +37,615 張;千張大戶持股 57.26%,較前一週增加 2.25 個百分點;融資增加 281 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 285.0
+   }
+  },
+  {
+   "code": "2352",
+   "name": "佳世達",
+   "market": "上市",
+   "close": 28.3,
+   "chgPct": 4.04,
+   "volume": 7489,
+   "avgVol": 5154,
+   "instNet": 3887,
+   "foreignNet": 3762,
+   "trustNet": 3,
+   "dealerNet": 122,
+   "inst5d": 11232,
+   "foreignStreak": 5,
+   "trustStreak": 1,
+   "marginChg": -172,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.7,
+    "inst5": 24.9,
+    "streak": 8.9,
+    "margin": 13.7,
+    "big": 15.6
+   },
+   "bigPct": 43.37,
+   "bigChg": 0.25,
+   "score": 87.8,
+   "rank": 4,
+   "tags": [
+    "外資連買5日",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 3,887 張(外資 +3,762、投信 +3);外資連買 5 日;近 5 日法人累計 +11,232 張;千張大戶持股 43.37%,較前一週增加 0.25 個百分點;融資減少 172 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 29.1
+   }
+  },
+  {
+   "code": "2316",
+   "name": "楠梓電",
+   "market": "上市",
+   "close": 133.0,
+   "chgPct": 9.92,
+   "volume": 3574,
+   "avgVol": 3639,
+   "instNet": 1520,
+   "foreignNet": 1259,
+   "trustNet": 245,
+   "dealerNet": 16,
+   "inst5d": 1635,
+   "foreignStreak": 2,
+   "trustStreak": 2,
+   "marginChg": -18,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.6,
+    "inst5": 18.8,
+    "streak": 7.9,
+    "margin": 10.5,
+    "big": 25.0
+   },
+   "bigPct": 54.26,
+   "bigChg": 1.05,
+   "score": 85.8,
+   "rank": 5,
+   "tags": [
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 1,520 張(外資 +1,259、投信 +245);外資連買 2 日;投信連買 2 日;近 5 日法人累計 +1,635 張;千張大戶持股 54.26%,較前一週增加 1.05 個百分點;融資減少 18 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 136.5
+   }
+  },
+  {
+   "code": "2385",
+   "name": "群光",
+   "market": "上市",
+   "close": 96.6,
+   "chgPct": 2.11,
+   "volume": 2227,
+   "avgVol": 1859,
+   "instNet": 833,
+   "foreignNet": 918,
+   "trustNet": -157,
+   "dealerNet": 72,
+   "inst5d": 1966,
+   "foreignStreak": 4,
+   "trustStreak": 0,
+   "marginChg": -67,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.9,
+    "inst5": 23.7,
+    "streak": 6.9,
+    "margin": 13.9,
+    "big": 16.8
+   },
+   "bigPct": 69.18,
+   "bigChg": 0.34,
+   "score": 85.2,
+   "rank": 6,
+   "tags": [
+    "外資連買4日",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 833 張(外資 +918、投信 -157);外資連買 4 日;近 5 日法人累計 +1,966 張;千張大戶持股 69.18%,較前一週增加 0.34 個百分點;融資減少 67 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 99.4
+   }
+  },
+  {
+   "code": "2609",
+   "name": "陽明",
+   "market": "上市",
+   "close": 60.3,
+   "chgPct": 2.73,
+   "volume": 15367,
+   "avgVol": 13840,
+   "instNet": 5089,
+   "foreignNet": 2228,
+   "trustNet": 2165,
+   "dealerNet": 696,
+   "inst5d": 18079,
+   "foreignStreak": 3,
+   "trustStreak": 4,
+   "marginChg": -215,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.1,
+    "inst5": 24.5,
+    "streak": 9.7,
+    "margin": 12.3,
+    "big": 15.5
+   },
+   "bigPct": 64.75,
+   "bigChg": 0.24,
+   "score": 85.1,
+   "rank": 7,
+   "tags": [
+    "投信連買4日",
+    "外資連買3日",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 5,089 張(外資 +2,228、投信 +2,165);外資連買 3 日;投信連買 4 日;近 5 日法人累計 +18,079 張;千張大戶持股 64.75%,較前一週增加 0.24 個百分點;融資減少 215 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 62.1
+   }
+  },
+  {
+   "code": "1504",
+   "name": "東元",
+   "market": "上市",
+   "close": 60.0,
+   "chgPct": 3.99,
+   "volume": 3455,
+   "avgVol": 3385,
+   "instNet": 2232,
+   "foreignNet": 1905,
+   "trustNet": -2,
+   "dealerNet": 328,
+   "inst5d": 5630,
+   "foreignStreak": 4,
+   "trustStreak": 0,
+   "marginChg": -229,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.5,
+    "inst5": 24.9,
+    "streak": 6.9,
+    "margin": 14.6,
+    "big": 13.0
+   },
+   "bigPct": 68.2,
+   "bigChg": 0.04,
+   "score": 83.9,
+   "rank": 8,
+   "tags": [
+    "外資連買4日",
+    "融資大減",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 2,232 張(外資 +1,905、投信 -2);外資連買 4 日;近 5 日法人累計 +5,630 張;千張大戶持股 68.20%,較前一週增加 0.04 個百分點;融資減少 229 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 61.8
+   }
+  },
+  {
+   "code": "1795",
+   "name": "美時",
+   "market": "上市",
+   "close": 172.0,
+   "chgPct": -2.55,
+   "volume": 2709,
+   "avgVol": 8253,
+   "instNet": 563,
+   "foreignNet": 249,
+   "trustNet": 227,
+   "dealerNet": 87,
+   "inst5d": 6917,
+   "foreignStreak": 5,
+   "trustStreak": 4,
+   "marginChg": -93,
+   "wBig": 25,
+   "parts": {
+    "inst1": 14.6,
+    "inst5": 22.6,
+    "streak": 9.9,
+    "margin": 11.7,
+    "big": 25.0
+   },
+   "bigPct": 55.23,
+   "bigChg": 2.28,
+   "score": 83.8,
+   "rank": 9,
+   "tags": [
+    "投信連買4日",
+    "外資連買5日",
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 563 張(外資 +249、投信 +227);外資連買 5 日;投信連買 4 日;近 5 日法人累計 +6,917 張;千張大戶持股 55.23%,較前一週增加 2.28 個百分點;融資減少 93 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 177.0
+   }
+  },
+  {
+   "code": "3673",
+   "name": "TPK-KY",
+   "market": "上市",
+   "close": 54.8,
+   "chgPct": 7.45,
+   "volume": 4764,
+   "avgVol": 3561,
+   "instNet": 1867,
+   "foreignNet": 1744,
+   "trustNet": 0,
+   "dealerNet": 123,
+   "inst5d": 3187,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": -192,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.2,
+    "inst5": 23.0,
+    "streak": 3.2,
+    "margin": 14.3,
+    "big": 19.0
+   },
+   "bigPct": 33.31,
+   "bigChg": 0.52,
+   "score": 83.7,
+   "rank": 10,
+   "tags": [
+    "大戶增持",
+    "融資大減"
+   ],
+   "reason": "三大法人買超 1,867 張(外資 +1,744、投信 +0);近 5 日法人累計 +3,187 張;千張大戶持股 33.31%,較前一週增加 0.52 個百分點;融資減少 192 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 56.4
+   }
+  },
+  {
+   "code": "2049",
+   "name": "上銀",
+   "market": "上市",
+   "close": 382.5,
+   "chgPct": 9.91,
+   "volume": 25024,
+   "avgVol": 12423,
+   "instNet": 4693,
+   "foreignNet": 1599,
+   "trustNet": 2735,
+   "dealerNet": 358,
+   "inst5d": 8163,
+   "foreignStreak": 4,
+   "trustStreak": 5,
+   "marginChg": -211,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.2,
+    "inst5": 21.3,
+    "streak": 10.0,
+    "margin": 12.6,
+    "big": 16.4
+   },
+   "bigPct": 59.62,
+   "bigChg": 0.31,
+   "score": 83.5,
+   "rank": 11,
+   "tags": [
+    "投信連買5日",
+    "外資連買4日"
+   ],
+   "reason": "三大法人買超 4,693 張(外資 +1,599、投信 +2,735);外資連買 4 日;投信連買 5 日;近 5 日法人累計 +8,163 張;千張大戶持股 59.62%,較前一週增加 0.31 個百分點;融資減少 211 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 393.5
+   }
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "market": "上市",
+   "close": 121.0,
+   "chgPct": 10.0,
+   "volume": 8899,
+   "avgVol": 5113,
+   "instNet": 3470,
+   "foreignNet": 977,
+   "trustNet": 2323,
+   "dealerNet": 171,
+   "inst5d": 6048,
+   "foreignStreak": 1,
+   "trustStreak": 4,
+   "marginChg": 103,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.6,
+    "inst5": 24.2,
+    "streak": 8.9,
+    "margin": 4.3,
+    "big": 21.0
+   },
+   "bigPct": 68.95,
+   "bigChg": 0.68,
+   "score": 83.0,
+   "rank": 12,
+   "tags": [
+    "投信連買4日",
+    "大戶增持",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 3,470 張(外資 +977、投信 +2,323);投信連買 4 日;近 5 日法人累計 +6,048 張;千張大戶持股 68.95%,較前一週增加 0.68 個百分點;融資增加 103 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 124.5
+   }
+  },
+  {
+   "code": "2353",
+   "name": "宏碁",
+   "market": "上市",
+   "close": 29.0,
+   "chgPct": 2.65,
+   "volume": 8573,
+   "avgVol": 10328,
+   "instNet": 4529,
+   "foreignNet": 4584,
+   "trustNet": -601,
+   "dealerNet": 545,
+   "inst5d": 11544,
+   "foreignStreak": 2,
+   "trustStreak": 0,
+   "marginChg": -449,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.8,
+    "inst5": 24.0,
+    "streak": 4.9,
+    "margin": 14.1,
+    "big": 15.9
+   },
+   "bigPct": 35.56,
+   "bigChg": 0.27,
+   "score": 82.7,
+   "rank": 13,
+   "tags": [
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 4,529 張(外資 +4,584、投信 -601);外資連買 2 日;近 5 日法人累計 +11,544 張;千張大戶持股 35.56%,較前一週增加 0.27 個百分點;融資減少 449 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 29.85
+   }
+  },
+  {
+   "code": "3706",
+   "name": "神達",
+   "market": "上市",
+   "close": 69.7,
+   "chgPct": 6.74,
+   "volume": 24496,
+   "avgVol": 15407,
+   "instNet": 4993,
+   "foreignNet": -9773,
+   "trustNet": 14527,
+   "dealerNet": 239,
+   "inst5d": 14726,
+   "foreignStreak": 0,
+   "trustStreak": 4,
+   "marginChg": -247,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.3,
+    "inst5": 23.3,
+    "streak": 8.6,
+    "margin": 12.4,
+    "big": 15.6
+   },
+   "bigPct": 52.65,
+   "bigChg": 0.25,
+   "score": 82.2,
+   "rank": 14,
+   "tags": [
+    "投信連買4日"
+   ],
+   "reason": "三大法人買超 4,993 張(外資 -9,773、投信 +14,527);投信連買 4 日;近 5 日法人累計 +14,726 張;千張大戶持股 52.65%,較前一週增加 0.25 個百分點;融資減少 247 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 71.7
+   }
+  },
+  {
+   "code": "8926",
+   "name": "台汽電",
+   "market": "上市",
+   "close": 54.9,
+   "chgPct": 0.37,
+   "volume": 11702,
+   "avgVol": 12132,
+   "instNet": 1377,
+   "foreignNet": -1876,
+   "trustNet": 2979,
+   "dealerNet": 274,
+   "inst5d": 7407,
+   "foreignStreak": 0,
+   "trustStreak": 4,
+   "marginChg": -192,
+   "wBig": 25,
+   "parts": {
+    "inst1": 17.2,
+    "inst5": 21.0,
+    "streak": 8.6,
+    "margin": 12.3,
+    "big": 22.5
+   },
+   "bigPct": 52.77,
+   "bigChg": 0.8,
+   "score": 81.6,
+   "rank": 15,
+   "tags": [
+    "投信連買4日",
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 1,377 張(外資 -1,876、投信 +2,979);投信連買 4 日;近 5 日法人累計 +7,407 張;千張大戶持股 52.77%,較前一週增加 0.80 個百分點;融資減少 192 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 56.5
+   }
+  },
+  {
+   "code": "6191",
+   "name": "精成科",
+   "market": "上市",
+   "close": 74.4,
+   "chgPct": 2.9,
+   "volume": 1126,
+   "avgVol": 1410,
+   "instNet": 447,
+   "foreignNet": 426,
+   "trustNet": 0,
+   "dealerNet": 21,
+   "inst5d": 1493,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": -58,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.3,
+    "inst5": 23.8,
+    "streak": 7.9,
+    "margin": 14.1,
+    "big": 13.4
+   },
+   "bigPct": 51.81,
+   "bigChg": 0.07,
+   "score": 81.5,
+   "rank": 16,
+   "tags": [
+    "外資連買5日",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 447 張(外資 +426、投信 +0);外資連買 5 日;近 5 日法人累計 +1,493 張;千張大戶持股 51.81%,較前一週增加 0.07 個百分點;融資減少 58 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 76.6
+   }
+  },
+  {
+   "code": "6757",
+   "name": "台灣虎航",
+   "market": "上市",
+   "close": 54.5,
+   "chgPct": 2.25,
+   "volume": 1018,
+   "avgVol": 1011,
+   "instNet": 312,
+   "foreignNet": 375,
+   "trustNet": -80,
+   "dealerNet": 17,
+   "inst5d": 399,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": -119,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.1,
+    "inst5": 17.9,
+    "streak": 3.2,
+    "margin": 14.9,
+    "big": 23.4
+   },
+   "bigPct": 73.17,
+   "bigChg": 0.87,
+   "score": 81.5,
+   "rank": 17,
+   "tags": [
+    "大戶增持",
+    "融資大減"
+   ],
+   "reason": "三大法人買超 312 張(外資 +375、投信 -80);近 5 日法人累計 +399 張;千張大戶持股 73.17%,較前一週增加 0.87 個百分點;融資減少 119 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 56.1
+   }
+  },
+  {
+   "code": "6962",
+   "name": "奕力-KY",
+   "market": "上市",
+   "close": 28.15,
+   "chgPct": 6.83,
+   "volume": 2103,
+   "avgVol": 1123,
+   "instNet": 944,
+   "foreignNet": 922,
+   "trustNet": 0,
+   "dealerNet": 21,
+   "inst5d": 1480,
+   "foreignStreak": 2,
+   "trustStreak": 0,
+   "marginChg": -286,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.8,
+    "inst5": 24.6,
+    "streak": 4.9,
+    "margin": 15.0,
+    "big": 11.4
+   },
+   "bigPct": 45.71,
+   "bigChg": -0.09,
+   "score": 80.7,
+   "rank": 18,
+   "tags": [
+    "融資大減",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 944 張(外資 +922、投信 +0);外資連買 2 日;近 5 日法人累計 +1,480 張;千張大戶持股 45.71%,較前一週減少 0.09 個百分點;融資減少 286 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 28.95
+   }
+  },
+  {
+   "code": "3042",
+   "name": "晶技",
+   "market": "上市",
+   "close": 126.0,
+   "chgPct": 3.28,
+   "volume": 1540,
+   "avgVol": 2453,
+   "instNet": 312,
+   "foreignNet": 254,
+   "trustNet": 0,
+   "dealerNet": 59,
+   "inst5d": 1285,
+   "foreignStreak": 3,
+   "trustStreak": 0,
+   "marginChg": -90,
+   "wBig": 25,
+   "parts": {
+    "inst1": 17.8,
+    "inst5": 20.0,
+    "streak": 6.0,
+    "margin": 13.9,
+    "big": 22.5
+   },
+   "bigPct": 46.67,
+   "bigChg": 0.8,
+   "score": 80.2,
+   "rank": 19,
+   "tags": [
+    "外資連買3日",
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 312 張(外資 +254、投信 +0);外資連買 3 日;近 5 日法人累計 +1,285 張;千張大戶持股 46.67%,較前一週增加 0.80 個百分點;融資減少 90 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 129.5
+   }
+  },
+  {
+   "code": "2498",
+   "name": "宏達電",
+   "market": "上市",
+   "close": 33.3,
+   "chgPct": 5.55,
+   "volume": 4506,
+   "avgVol": 2912,
+   "instNet": 1653,
+   "foreignNet": 1554,
+   "trustNet": -3,
+   "dealerNet": 102,
+   "inst5d": 2499,
+   "foreignStreak": 2,
+   "trustStreak": 0,
+   "marginChg": -275,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.3,
+    "inst5": 22.8,
+    "streak": 4.9,
+    "margin": 14.8,
+    "big": 12.8
+   },
+   "bigPct": 33.13,
+   "bigChg": 0.02,
+   "score": 79.6,
+   "rank": 20,
+   "tags": [
+    "融資大減"
+   ],
+   "reason": "三大法人買超 1,653 張(外資 +1,554、投信 -3);外資連買 2 日;近 5 日法人累計 +2,499 張;千張大戶持股 33.13%,較前一週增加 0.02 個百分點;融資減少 275 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 34.25
+   }
+  },
+  {
+   "code": "4105",
+   "name": "東洋",
+   "market": "上櫃",
+   "close": 89.3,
+   "chgPct": 0.68,
+   "volume": 934,
+   "avgVol": 1411,
+   "instNet": 348,
+   "foreignNet": 302,
+   "trustNet": 0,
+   "dealerNet": 46,
+   "inst5d": 1708,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": -129,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.4,
+    "inst5": 24.8,
+    "streak": 9.2,
+    "margin": 14.9,
+    "big": 25.0
+   },
+   "bigPct": 39.66,
+   "bigChg": 1.13,
+   "score": 97.3,
+   "rank": 1,
+   "tags": [
+    "外資連買5日",
+    "大戶增持",
+    "融資大減",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 348 張(外資 +302、投信 +0);外資連買 5 日;近 5 日法人累計 +1,708 張;千張大戶持股 39.66%,較前一週增加 1.13 個百分點;融資減少 129 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 91.9
+   }
+  },
+  {
+   "code": "3260",
+   "name": "威剛",
+   "market": "上櫃",
+   "close": 329.5,
+   "chgPct": 3.62,
+   "volume": 15365,
+   "avgVol": 15732,
+   "instNet": 3972,
+   "foreignNet": -1968,
+   "trustNet": 6077,
+   "dealerNet": -137,
+   "inst5d": 15858,
+   "foreignStreak": 0,
+   "trustStreak": 5,
+   "marginChg": -279,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.6,
+    "inst5": 24.5,
+    "streak": 9.8,
+    "margin": 13.1,
+    "big": 25.0
+   },
+   "bigPct": 28.67,
+   "bigChg": 1.89,
+   "score": 96.0,
+   "rank": 2,
+   "tags": [
+    "投信連買5日",
+    "大戶增持",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 3,972 張(外資 -1,968、投信 +6,077);投信連買 5 日;近 5 日法人累計 +15,858 張;千張大戶持股 28.67%,較前一週增加 1.89 個百分點;融資減少 279 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 339.0
+   }
+  },
+  {
+   "code": "6121",
+   "name": "新普",
+   "market": "上櫃",
+   "close": 309.5,
+   "chgPct": 1.81,
+   "volume": 1225,
+   "avgVol": 1146,
+   "instNet": 521,
+   "foreignNet": -1,
+   "trustNet": 557,
+   "dealerNet": -35,
+   "inst5d": 1410,
+   "foreignStreak": 0,
+   "trustStreak": 5,
+   "marginChg": -19,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.8,
+    "inst5": 25.0,
+    "streak": 9.8,
+    "margin": 12.8,
+    "big": 12.1
+   },
+   "bigPct": 47.65,
+   "bigChg": -0.03,
+   "score": 84.5,
+   "rank": 3,
+   "tags": [
+    "投信連買5日",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 521 張(外資 -1、投信 +557);投信連買 5 日;近 5 日法人累計 +1,410 張;千張大戶持股 47.65%,較前一週減少 0.03 個百分點;融資減少 19 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 318.5
+   }
+  },
+  {
+   "code": "6016",
+   "name": "康和證",
+   "market": "上櫃",
+   "close": 15.55,
+   "chgPct": 2.64,
+   "volume": 1000,
+   "avgVol": 1894,
+   "instNet": 162,
+   "foreignNet": 162,
+   "trustNet": 0,
+   "dealerNet": 0,
+   "inst5d": 2064,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": -46,
+   "wBig": 25,
+   "parts": {
+    "inst1": 19.8,
+    "inst5": 24.7,
+    "streak": 9.2,
+    "margin": 13.3,
+    "big": 15.2
+   },
+   "bigPct": 44.52,
+   "bigChg": 0.22,
+   "score": 82.2,
+   "rank": 4,
+   "tags": [
+    "外資連買5日",
+    "5日買超>均量"
+   ],
+   "reason": "三大法人買超 162 張(外資 +162、投信 +0);外資連買 5 日;近 5 日法人累計 +2,064 張;千張大戶持股 44.52%,較前一週增加 0.22 個百分點;融資減少 46 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 16.0
+   }
+  },
+  {
+   "code": "3162",
+   "name": "精確",
+   "market": "上櫃",
+   "close": 56.0,
+   "chgPct": 6.06,
+   "volume": 2612,
+   "avgVol": 1671,
+   "instNet": 405,
+   "foreignNet": 404,
+   "trustNet": 0,
+   "dealerNet": 1,
+   "inst5d": 1127,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": -20,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.3,
+    "inst5": 22.6,
+    "streak": 9.2,
+    "margin": 12.1,
+    "big": 14.8
+   },
+   "bigPct": 55.59,
+   "bigChg": 0.18,
+   "score": 82.0,
+   "rank": 5,
+   "tags": [
+    "外資連買5日"
+   ],
+   "reason": "三大法人買超 405 張(外資 +404、投信 +0);外資連買 5 日;近 5 日法人累計 +1,127 張;千張大戶持股 55.59%,較前一週增加 0.18 個百分點;融資減少 20 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 57.6
+   }
+  },
+  {
+   "code": "6207",
+   "name": "雷科",
+   "market": "上櫃",
+   "close": 76.1,
+   "chgPct": 2.42,
+   "volume": 857,
+   "avgVol": 1281,
+   "instNet": 63,
+   "foreignNet": 64,
+   "trustNet": 0,
+   "dealerNet": -1,
+   "inst5d": 695,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": 20,
+   "wBig": 25,
+   "parts": {
+    "inst1": 17.9,
+    "inst5": 21.9,
+    "streak": 9.2,
+    "margin": 6.9,
+    "big": 25.0
+   },
+   "bigPct": 10.04,
+   "bigChg": 1.23,
+   "score": 80.9,
+   "rank": 6,
+   "tags": [
+    "外資連買5日",
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 63 張(外資 +64、投信 +0);外資連買 5 日;近 5 日法人累計 +695 張;千張大戶持股 10.04%,較前一週增加 1.23 個百分點;融資增加 20 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 78.3
+   }
+  },
+  {
+   "code": "6217",
+   "name": "中探針",
+   "market": "上櫃",
+   "close": 89.3,
+   "chgPct": 2.29,
+   "volume": 1436,
+   "avgVol": 2185,
+   "instNet": 95,
+   "foreignNet": 94,
+   "trustNet": 0,
+   "dealerNet": 1,
+   "inst5d": 1081,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": -6,
+   "wBig": 25,
+   "parts": {
+    "inst1": 17.4,
+    "inst5": 21.4,
+    "streak": 5.8,
+    "margin": 11.2,
+    "big": 24.8
+   },
+   "bigPct": 12.65,
+   "bigChg": 0.98,
+   "score": 80.6,
+   "rank": 7,
+   "tags": [
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 95 張(外資 +94、投信 +0);近 5 日法人累計 +1,081 張;千張大戶持股 12.65%,較前一週增加 0.98 個百分點;融資減少 6 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 91.9
+   }
+  },
+  {
+   "code": "3227",
+   "name": "原相",
+   "market": "上櫃",
+   "close": 208.0,
+   "chgPct": 8.9,
+   "volume": 4559,
+   "avgVol": 1653,
+   "instNet": 1249,
+   "foreignNet": 788,
+   "trustNet": 126,
+   "dealerNet": 335,
+   "inst5d": 1607,
+   "foreignStreak": 2,
+   "trustStreak": 1,
+   "marginChg": 147,
+   "wBig": 25,
+   "parts": {
+    "inst1": 25.0,
+    "inst5": 24.3,
+    "streak": 8.3,
+    "margin": 1.4,
+    "big": 20.1
+   },
+   "bigPct": 27.02,
+   "bigChg": 0.61,
+   "score": 79.1,
+   "rank": 8,
+   "tags": [
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 1,249 張(外資 +788、投信 +126);外資連買 2 日;近 5 日法人累計 +1,607 張;千張大戶持股 27.02%,較前一週增加 0.61 個百分點;融資增加 147 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 214.0
+   }
+  },
+  {
+   "code": "8054",
+   "name": "安國",
+   "market": "上櫃",
+   "close": 62.2,
+   "chgPct": 2.81,
+   "volume": 620,
+   "avgVol": 1114,
+   "instNet": 150,
+   "foreignNet": 158,
+   "trustNet": 5,
+   "dealerNet": -13,
+   "inst5d": 538,
+   "foreignStreak": 4,
+   "trustStreak": 1,
+   "marginChg": -70,
+   "wBig": 25,
+   "parts": {
+    "inst1": 21.4,
+    "inst5": 21.2,
+    "streak": 9.5,
+    "margin": 14.4,
+    "big": 12.5
+   },
+   "bigPct": 27.43,
+   "bigChg": 0.0,
+   "score": 79.0,
+   "rank": 9,
+   "tags": [
+    "外資連買4日",
+    "融資大減"
+   ],
+   "reason": "三大法人買超 150 張(外資 +158、投信 +5);外資連買 4 日;近 5 日法人累計 +538 張;千張大戶持股 27.43%,較前一週增加 0.00 個百分點;融資減少 70 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 64.0
+   }
+  },
+  {
+   "code": "3293",
+   "name": "鈊象",
+   "market": "上櫃",
+   "close": 839.0,
+   "chgPct": 2.69,
+   "volume": 3561,
+   "avgVol": 3138,
+   "instNet": 957,
+   "foreignNet": 2250,
+   "trustNet": -1394,
+   "dealerNet": 101,
+   "inst5d": 1132,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": -52,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.3,
+    "inst5": 19.3,
+    "streak": 9.2,
+    "margin": 12.7,
+    "big": 13.2
+   },
+   "bigPct": 52.01,
+   "bigChg": 0.06,
+   "score": 78.7,
+   "rank": 10,
+   "tags": [
+    "外資連買5日"
+   ],
+   "reason": "三大法人買超 957 張(外資 +2,250、投信 -1,394);外資連買 5 日;近 5 日法人累計 +1,132 張;千張大戶持股 52.01%,較前一週增加 0.06 個百分點;融資減少 52 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 864
+   }
+  },
+  {
+   "code": "8086",
+   "name": "宏捷科",
+   "market": "上櫃",
+   "close": 85.8,
+   "chgPct": 4.89,
+   "volume": 1663,
+   "avgVol": 1823,
+   "instNet": 357,
+   "foreignNet": 334,
+   "trustNet": 0,
+   "dealerNet": 22,
+   "inst5d": 1309,
+   "foreignStreak": 4,
+   "trustStreak": 0,
+   "marginChg": -3,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.8,
+    "inst5": 23.1,
+    "streak": 8.6,
+    "margin": 10.8,
+    "big": 13.0
+   },
+   "bigPct": 39.05,
+   "bigChg": 0.04,
+   "score": 78.3,
+   "rank": 11,
+   "tags": [
+    "外資連買4日"
+   ],
+   "reason": "三大法人買超 357 張(外資 +334、投信 +0);外資連買 4 日;近 5 日法人累計 +1,309 張;千張大戶持股 39.05%,較前一週增加 0.04 個百分點;融資減少 3 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 88.3
+   }
+  },
+  {
+   "code": "6179",
+   "name": "亞通",
+   "market": "上櫃",
+   "close": 26.95,
+   "chgPct": 4.05,
+   "volume": 1531,
+   "avgVol": 1355,
+   "instNet": 363,
+   "foreignNet": 360,
+   "trustNet": 0,
+   "dealerNet": 3,
+   "inst5d": 436,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": 20,
+   "wBig": 25,
+   "parts": {
+    "inst1": 23.8,
+    "inst5": 18.3,
+    "streak": 5.8,
+    "margin": 7.1,
+    "big": 21.8
+   },
+   "bigPct": 31.89,
+   "bigChg": 0.74,
+   "score": 76.8,
+   "rank": 12,
+   "tags": [
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 363 張(外資 +360、投信 +0);近 5 日法人累計 +436 張;千張大戶持股 31.89%,較前一週增加 0.74 個百分點;融資增加 20 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 27.75
+   }
+  },
+  {
+   "code": "3285",
+   "name": "微端",
+   "market": "上櫃",
+   "close": 51.5,
+   "chgPct": 0.39,
+   "volume": 433,
+   "avgVol": 1096,
+   "instNet": 39,
+   "foreignNet": 38,
+   "trustNet": 0,
+   "dealerNet": 0,
+   "inst5d": 505,
+   "foreignStreak": 2,
+   "trustStreak": 0,
+   "marginChg": 26,
+   "wBig": 25,
+   "parts": {
+    "inst1": 16.9,
+    "inst5": 20.9,
+    "streak": 7.3,
+    "margin": 6.1,
+    "big": 25.0
+   },
+   "bigPct": 54.19,
+   "bigChg": 2.34,
+   "score": 76.2,
+   "rank": 13,
+   "tags": [
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 39 張(外資 +38、投信 +0);外資連買 2 日;近 5 日法人累計 +505 張;千張大戶持股 54.19%,較前一週增加 2.34 個百分點;融資增加 26 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 53.0
+   }
+  },
+  {
+   "code": "5347",
+   "name": "世界",
+   "market": "上櫃",
+   "close": 118.5,
+   "chgPct": 2.16,
+   "volume": 4326,
+   "avgVol": 6818,
+   "instNet": 1272,
+   "foreignNet": 1086,
+   "trustNet": 121,
+   "dealerNet": 65,
+   "inst5d": 5467,
+   "foreignStreak": 1,
+   "trustStreak": 4,
+   "marginChg": 98,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.6,
+    "inst5": 23.4,
+    "streak": 9.7,
+    "margin": 7.2,
+    "big": 12.9
+   },
+   "bigPct": 79.21,
+   "bigChg": 0.03,
+   "score": 75.8,
+   "rank": 14,
+   "tags": [
+    "投信連買4日"
+   ],
+   "reason": "三大法人買超 1,272 張(外資 +1,086、投信 +121);投信連買 4 日;近 5 日法人累計 +5,467 張;千張大戶持股 79.21%,較前一週增加 0.03 個百分點;融資增加 98 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 122.0
+   }
+  },
+  {
+   "code": "5328",
+   "name": "華容",
+   "market": "上櫃",
+   "close": 34.1,
+   "chgPct": 1.79,
+   "volume": 607,
+   "avgVol": 1400,
+   "instNet": 154,
+   "foreignNet": 154,
+   "trustNet": 0,
+   "dealerNet": 0,
+   "inst5d": 869,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": 11,
+   "wBig": 25,
+   "parts": {
+    "inst1": 20.9,
+    "inst5": 22.4,
+    "streak": 9.2,
+    "margin": 8.3,
+    "big": 14.0
+   },
+   "bigPct": 37.36,
+   "bigChg": 0.12,
+   "score": 74.8,
+   "rank": 15,
+   "tags": [
+    "外資連買5日"
+   ],
+   "reason": "三大法人買超 154 張(外資 +154、投信 +0);外資連買 5 日;近 5 日法人累計 +869 張;千張大戶持股 37.36%,較前一週增加 0.12 個百分點;融資增加 11 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 35.1
+   }
+  },
+  {
+   "code": "8088",
+   "name": "品安",
+   "market": "上櫃",
+   "close": 37.5,
+   "chgPct": -2.85,
+   "volume": 1730,
+   "avgVol": 2744,
+   "instNet": 218,
+   "foreignNet": 214,
+   "trustNet": 0,
+   "dealerNet": 4,
+   "inst5d": 275,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": -1,
+   "wBig": 25,
+   "parts": {
+    "inst1": 19.5,
+    "inst5": 14.3,
+    "streak": 5.8,
+    "margin": 10.2,
+    "big": 25.0
+   },
+   "bigPct": 14.78,
+   "bigChg": 1.67,
+   "score": 74.8,
+   "rank": 16,
+   "tags": [
+    "大戶增持"
+   ],
+   "reason": "三大法人買超 218 張(外資 +214、投信 +0);近 5 日法人累計 +275 張;千張大戶持股 14.78%,較前一週增加 1.67 個百分點;融資減少 1 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 38.6
+   }
+  },
+  {
+   "code": "8299",
+   "name": "群聯",
+   "market": "上櫃",
+   "close": 1530.0,
+   "chgPct": 1.66,
+   "volume": 2459,
+   "avgVol": 3738,
+   "instNet": 621,
+   "foreignNet": 526,
+   "trustNet": 132,
+   "dealerNet": -37,
+   "inst5d": 1444,
+   "foreignStreak": 1,
+   "trustStreak": 5,
+   "marginChg": -55,
+   "wBig": 25,
+   "parts": {
+    "inst1": 22.2,
+    "inst5": 20.2,
+    "streak": 9.9,
+    "margin": 12.5,
+    "big": 9.8
+   },
+   "bigPct": 29.7,
+   "bigChg": -0.22,
+   "score": 74.6,
+   "rank": 17,
+   "tags": [
+    "投信連買5日"
+   ],
+   "reason": "三大法人買超 621 張(外資 +526、投信 +132);投信連買 5 日;近 5 日法人累計 +1,444 張;千張大戶持股 29.70%,較前一週減少 0.22 個百分點;融資減少 55 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 1575
+   }
+  },
+  {
+   "code": "4743",
+   "name": "合一",
+   "market": "上櫃",
+   "close": 48.9,
+   "chgPct": 5.5,
+   "volume": 3721,
+   "avgVol": 3774,
+   "instNet": 546,
+   "foreignNet": 397,
+   "trustNet": 0,
+   "dealerNet": 149,
+   "inst5d": 3278,
+   "foreignStreak": 5,
+   "trustStreak": 0,
+   "marginChg": 96,
+   "wBig": 25,
+   "parts": {
+    "inst1": 21.9,
+    "inst5": 23.8,
+    "streak": 9.2,
+    "margin": 5.7,
+    "big": 13.8
+   },
+   "bigPct": 41.94,
+   "bigChg": 0.1,
+   "score": 74.4,
+   "rank": 18,
+   "tags": [
+    "外資連買5日"
+   ],
+   "reason": "三大法人買超 546 張(外資 +397、投信 +0);外資連買 5 日;近 5 日法人累計 +3,278 張;千張大戶持股 41.94%,較前一週增加 0.10 個百分點;融資增加 96 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 50.3
+   }
+  },
+  {
+   "code": "5498",
+   "name": "凱崴",
+   "market": "上櫃",
+   "close": 38.0,
+   "chgPct": 4.11,
+   "volume": 1414,
+   "avgVol": 1353,
+   "instNet": 368,
+   "foreignNet": 368,
+   "trustNet": 0,
+   "dealerNet": 0,
+   "inst5d": 290,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": -79,
+   "wBig": 25,
+   "parts": {
+    "inst1": 24.0,
+    "inst5": 16.2,
+    "streak": 5.8,
+    "margin": 14.3,
+    "big": 12.5
+   },
+   "bigPct": 29.31,
+   "bigChg": 0.0,
+   "score": 72.8,
+   "rank": 19,
+   "tags": [
+    "融資大減"
+   ],
+   "reason": "三大法人買超 368 張(外資 +368、投信 +0);近 5 日法人累計 +290 張;千張大戶持股 29.31%,較前一週增加 0.00 個百分點;融資減少 79 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 39.1
+   }
+  },
+  {
+   "code": "5864",
+   "name": "致和證",
+   "market": "上櫃",
+   "close": 20.5,
+   "chgPct": 3.27,
+   "volume": 1138,
+   "avgVol": 2114,
+   "instNet": 117,
+   "foreignNet": 117,
+   "trustNet": 0,
+   "dealerNet": 0,
+   "inst5d": 1965,
+   "foreignStreak": 1,
+   "trustStreak": 0,
+   "marginChg": 27,
+   "wBig": 25,
+   "parts": {
+    "inst1": 18.3,
+    "inst5": 24.1,
+    "streak": 5.8,
+    "margin": 7.7,
+    "big": 16.9
+   },
+   "bigPct": 59.88,
+   "bigChg": 0.35,
+   "score": 72.8,
+   "rank": 20,
+   "tags": [],
+   "reason": "三大法人買超 117 張(外資 +117、投信 +0);近 5 日法人累計 +1,965 張;千張大戶持股 59.88%,較前一週增加 0.35 個百分點;融資增加 27 張。",
+   "entryRef": {
+    "rule": "gap",
+    "maxOpen": 21.1
+   }
+  }
+ ],
+ "dayTrade": {
+  "universe": 335,
+  "long": [
+   {
+    "code": "2049",
+    "name": "上銀",
+    "market": "上市",
+    "close": 382.5,
+    "chgPct": 9.91,
+    "volume": 25024,
+    "turnover": 7.07,
+    "dtRatio": 57.5,
+    "surge": 2.7,
+    "pos": 1.0,
+    "instNet": 4693,
+    "rank": 1,
+    "score": 88.0,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "爆量 2.7 倍",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.91%,收盤位於當日區間 100%;成交量為前 4 日均量的 2.7 倍,週轉率 7.07%,當沖比率 57.5%;三大法人買超 4,693 張。",
+    "levels": null
+   },
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "market": "上市",
+    "close": 277.0,
+    "chgPct": 9.92,
+    "volume": 49496,
+    "turnover": 10.03,
+    "dtRatio": 46.4,
+    "surge": 1.36,
+    "pos": 1.0,
+    "instNet": 14972,
+    "rank": 2,
+    "score": 86.5,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "高週轉",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.92%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.4 倍,週轉率 10.03%,當沖比率 46.4%;三大法人買超 14,972 張。",
+    "levels": null
+   },
+   {
+    "code": "6166",
+    "name": "凌華",
+    "market": "上市",
+    "close": 139.5,
+    "chgPct": 9.84,
+    "volume": 14183,
+    "turnover": 6.5,
+    "dtRatio": 50.1,
+    "surge": 3.18,
+    "pos": 1.0,
+    "instNet": 1882,
+    "rank": 3,
+    "score": 85.3,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "爆量 3.2 倍",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.84%,收盤位於當日區間 100%;成交量為前 4 日均量的 3.2 倍,週轉率 6.50%,當沖比率 50.1%;三大法人買超 1,882 張。",
+    "levels": null
+   },
+   {
+    "code": "8234",
+    "name": "新漢",
+    "market": "上櫃",
+    "close": 82.8,
+    "chgPct": 5.61,
+    "volume": 31056,
+    "turnover": 21.99,
+    "dtRatio": 73.4,
+    "surge": 4.4,
+    "pos": 0.98,
+    "instNet": 394,
+    "rank": 4,
+    "score": 83.0,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 4.4 倍",
+     "高週轉",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +5.61%,收盤位於當日區間 98%;成交量為前 4 日均量的 4.4 倍,週轉率 21.99%,當沖比率 73.4%;三大法人買超 394 張。",
+    "levels": null
+   },
+   {
+    "code": "2535",
+    "name": "達欣工",
+    "market": "上市",
+    "close": 90.6,
+    "chgPct": 5.23,
+    "volume": 41219,
+    "turnover": 15.22,
+    "dtRatio": 0.3,
+    "surge": 130.24,
+    "pos": 0.96,
+    "instNet": 35586,
+    "rank": 5,
+    "score": 82.9,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 130.2 倍",
+     "高週轉",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +5.23%,收盤位於當日區間 96%;成交量為前 4 日均量的 130.2 倍,週轉率 15.22%,當沖比率 0.3%;三大法人買超 35,586 張。",
+    "levels": null
+   },
+   {
+    "code": "4576",
+    "name": "大銀微系統",
+    "market": "上市",
+    "close": 311.0,
+    "chgPct": 7.99,
+    "volume": 17462,
+    "turnover": 14.58,
+    "dtRatio": 65.9,
+    "surge": 2.73,
+    "pos": 0.73,
+    "instNet": 2018,
+    "rank": 6,
+    "score": 82.6,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 2.7 倍",
+     "高週轉",
+     "當沖熱",
+     "法人買超"
+    ],
+    "reason": "漲跌 +7.99%,收盤位於當日區間 73%;成交量為前 4 日均量的 2.7 倍,週轉率 14.58%,當沖比率 65.9%;三大法人買超 2,018 張。",
+    "levels": null
+   },
+   {
+    "code": "6152",
+    "name": "百一",
+    "market": "上市",
+    "close": 17.9,
+    "chgPct": 8.81,
+    "volume": 8983,
+    "turnover": 5.36,
+    "dtRatio": 44.8,
+    "surge": 2.42,
+    "pos": 0.89,
+    "instNet": 2034,
+    "rank": 7,
+    "score": 81.6,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 2.4 倍",
+     "當沖熱",
+     "法人買超"
+    ],
+    "reason": "漲跌 +8.81%,收盤位於當日區間 89%;成交量為前 4 日均量的 2.4 倍,週轉率 5.36%,當沖比率 44.8%;三大法人買超 2,034 張。",
+    "levels": null
+   },
+   {
+    "code": "3691",
+    "name": "碩禾",
+    "market": "上櫃",
+    "close": 132.0,
+    "chgPct": 10.0,
+    "volume": 4717,
+    "turnover": 4.63,
+    "dtRatio": 42.8,
+    "surge": 2.4,
+    "pos": 1.0,
+    "instNet": 333,
+    "rank": 8,
+    "score": 80.4,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "爆量 2.4 倍",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +10.00%,收盤位於當日區間 100%;成交量為前 4 日均量的 2.4 倍,週轉率 4.63%,當沖比率 42.8%;三大法人買超 333 張。",
+    "levels": null
+   },
+   {
+    "code": "3596",
+    "name": "智易",
+    "market": "上市",
+    "close": 172.5,
+    "chgPct": 9.87,
+    "volume": 6267,
+    "turnover": 2.84,
+    "dtRatio": 24.0,
+    "surge": 2.86,
+    "pos": 1.0,
+    "instNet": 2072,
+    "rank": 9,
+    "score": 80.2,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "爆量 2.9 倍",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.87%,收盤位於當日區間 100%;成交量為前 4 日均量的 2.9 倍,週轉率 2.84%,當沖比率 24.0%;三大法人買超 2,072 張。",
+    "levels": null
+   },
+   {
+    "code": "6263",
+    "name": "普萊德",
+    "market": "上櫃",
+    "close": 198.5,
+    "chgPct": 9.97,
+    "volume": 3499,
+    "turnover": 5.6,
+    "dtRatio": 38.0,
+    "surge": 2.32,
+    "pos": 1.0,
+    "instNet": 288,
+    "rank": 10,
+    "score": 80.2,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "爆量 2.3 倍",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.97%,收盤位於當日區間 100%;成交量為前 4 日均量的 2.3 倍,週轉率 5.60%,當沖比率 38.0%;三大法人買超 288 張。",
+    "levels": null
+   },
+   {
+    "code": "3227",
+    "name": "原相",
+    "market": "上櫃",
+    "close": 208.0,
+    "chgPct": 8.9,
+    "volume": 4559,
+    "turnover": 3.0,
+    "dtRatio": 30.5,
+    "surge": 4.92,
+    "pos": 0.94,
+    "instNet": 1249,
+    "rank": 11,
+    "score": 79.9,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 4.9 倍",
+     "法人買超"
+    ],
+    "reason": "漲跌 +8.90%,收盤位於當日區間 94%;成交量為前 4 日均量的 4.9 倍,週轉率 3.00%,當沖比率 30.5%;三大法人買超 1,249 張。",
+    "levels": null
+   },
+   {
+    "code": "8050",
+    "name": "廣積",
+    "market": "上櫃",
+    "close": 69.6,
+    "chgPct": 7.24,
+    "volume": 21560,
+    "turnover": 10.51,
+    "dtRatio": 53.5,
+    "surge": 3.98,
+    "pos": 0.73,
+    "instNet": 1840,
+    "rank": 12,
+    "score": 79.3,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 4.0 倍",
+     "高週轉",
+     "當沖熱",
+     "法人買超"
+    ],
+    "reason": "漲跌 +7.24%,收盤位於當日區間 73%;成交量為前 4 日均量的 4.0 倍,週轉率 10.51%,當沖比率 53.5%;三大法人買超 1,840 張。",
+    "levels": null
+   },
+   {
+    "code": "4540",
+    "name": "全球傳動",
+    "market": "上市",
+    "close": 66.7,
+    "chgPct": 5.71,
+    "volume": 27378,
+    "turnover": 23.77,
+    "dtRatio": 69.2,
+    "surge": 5.45,
+    "pos": 0.67,
+    "instNet": 716,
+    "rank": 13,
+    "score": 78.8,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 5.5 倍",
+     "高週轉",
+     "當沖熱",
+     "法人買超"
+    ],
+    "reason": "漲跌 +5.71%,收盤位於當日區間 67%;成交量為前 4 日均量的 5.5 倍,週轉率 23.77%,當沖比率 69.2%;三大法人買超 716 張。",
+    "levels": null
+   },
+   {
+    "code": "3163",
+    "name": "波若威",
+    "market": "上櫃",
+    "close": 379.5,
+    "chgPct": 10.0,
+    "volume": 4023,
+    "turnover": 4.25,
+    "dtRatio": 58.2,
+    "surge": 1.07,
+    "pos": 1.0,
+    "instNet": 236,
+    "rank": 14,
+    "score": 78.5,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +10.00%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.1 倍,週轉率 4.25%,當沖比率 58.2%;三大法人買超 236 張。",
+    "levels": null
+   },
+   {
+    "code": "2451",
+    "name": "創見",
+    "market": "上市",
+    "close": 280.5,
+    "chgPct": 7.68,
+    "volume": 13845,
+    "turnover": 3.21,
+    "dtRatio": 33.4,
+    "surge": 2.45,
+    "pos": 0.8,
+    "instNet": 6192,
+    "rank": 15,
+    "score": 78.1,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 2.5 倍",
+     "法人買超"
+    ],
+    "reason": "漲跌 +7.68%,收盤位於當日區間 80%;成交量為前 4 日均量的 2.5 倍,週轉率 3.21%,當沖比率 33.4%;三大法人買超 6,192 張。",
+    "levels": null
+   },
+   {
+    "code": "6690",
+    "name": "安碁資訊",
+    "market": "上櫃",
+    "close": 366.0,
+    "chgPct": 9.91,
+    "volume": 5121,
+    "turnover": 17.07,
+    "dtRatio": 60.2,
+    "surge": 0.81,
+    "pos": 1.0,
+    "instNet": 202,
+    "rank": 16,
+    "score": 77.6,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "高週轉",
+     "當沖熱",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.91%,收盤位於當日區間 100%;成交量為前 4 日均量的 0.8 倍,週轉率 17.07%,當沖比率 60.2%;三大法人買超 202 張。",
+    "levels": null
+   },
+   {
+    "code": "3005",
+    "name": "神基",
+    "market": "上市",
+    "close": 121.0,
+    "chgPct": 10.0,
+    "volume": 8899,
+    "turnover": 1.42,
+    "dtRatio": 24.9,
+    "surge": 2.14,
+    "pos": 1.0,
+    "instNet": 3470,
+    "rank": 17,
+    "score": 77.3,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "爆量 2.1 倍",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +10.00%,收盤位於當日區間 100%;成交量為前 4 日均量的 2.1 倍,週轉率 1.42%,當沖比率 24.9%;三大法人買超 3,470 張。",
+    "levels": null
+   },
+   {
+    "code": "4961",
+    "name": "天鈺",
+    "market": "上市",
+    "close": 198.0,
+    "chgPct": 8.79,
+    "volume": 2133,
+    "turnover": 1.76,
+    "dtRatio": 30.1,
+    "surge": 2.81,
+    "pos": 0.93,
+    "instNet": 555,
+    "rank": 18,
+    "score": 75.5,
+    "thesis": "強勢續攻",
+    "tags": [
+     "爆量 2.8 倍",
+     "法人買超"
+    ],
+    "reason": "漲跌 +8.79%,收盤位於當日區間 93%;成交量為前 4 日均量的 2.8 倍,週轉率 1.76%,當沖比率 30.1%;三大法人買超 555 張。",
+    "levels": null
+   },
+   {
+    "code": "2316",
+    "name": "楠梓電",
+    "market": "上市",
+    "close": 133.0,
+    "chgPct": 9.92,
+    "volume": 3574,
+    "turnover": 1.96,
+    "dtRatio": 30.4,
+    "surge": 0.98,
+    "pos": 1.0,
+    "instNet": 1520,
+    "rank": 19,
+    "score": 75.3,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.92%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.0 倍,週轉率 1.96%,當沖比率 30.4%;三大法人買超 1,520 張。",
+    "levels": null
+   },
+   {
+    "code": "5388",
+    "name": "中磊",
+    "market": "上市",
+    "close": 84.8,
+    "chgPct": 9.99,
+    "volume": 10556,
+    "turnover": 3.47,
+    "dtRatio": 10.5,
+    "surge": 1.65,
+    "pos": 1.0,
+    "instNet": 1538,
+    "rank": 20,
+    "score": 75.1,
+    "thesis": "強勢續攻",
+    "tags": [
+     "漲停",
+     "收最高",
+     "法人買超"
+    ],
+    "reason": "漲跌 +9.99%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.6 倍,週轉率 3.47%,當沖比率 10.5%;三大法人買超 1,538 張。",
+    "levels": null
+   }
+  ],
+  "short": [
+   {
+    "code": "7819",
+    "name": "精誠金融",
+    "market": "上櫃",
+    "close": 48.75,
+    "chgPct": 7.5,
+    "volume": 2721,
+    "turnover": 10.77,
+    "dtRatio": 58.5,
+    "surge": 4.1,
+    "pos": 0.82,
+    "instNet": -57,
+    "rank": 1,
+    "score": 82.1,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "隔日沖賣壓",
+     "爆量 4.1 倍",
+     "高週轉",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +7.50%,收盤位於當日區間 82%;成交量為前 4 日均量的 4.1 倍,週轉率 10.77%,當沖比率 58.5%;三大法人賣超 57 張。",
+    "levels": null
+   },
+   {
+    "code": "2405",
+    "name": "輔信",
+    "market": "上市",
+    "close": 14.75,
+    "chgPct": 9.67,
+    "volume": 6664,
+    "turnover": 1.94,
+    "dtRatio": 37.4,
+    "surge": 3.86,
+    "pos": 1.0,
+    "instNet": -1787,
+    "rank": 2,
+    "score": 81.6,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "漲停",
+     "隔日沖賣壓",
+     "爆量 3.9 倍",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +9.67%,收盤位於當日區間 100%;成交量為前 4 日均量的 3.9 倍,週轉率 1.94%,當沖比率 37.4%;三大法人賣超 1,787 張。",
+    "levels": null
+   },
+   {
+    "code": "5403",
+    "name": "中菲",
+    "market": "上櫃",
+    "close": 109.5,
+    "chgPct": 8.42,
+    "volume": 2730,
+    "turnover": 3.49,
+    "dtRatio": 45.6,
+    "surge": 5.4,
+    "pos": 0.95,
+    "instNet": -189,
+    "rank": 3,
+    "score": 80.8,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "隔日沖賣壓",
+     "爆量 5.4 倍",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +8.42%,收盤位於當日區間 95%;成交量為前 4 日均量的 5.4 倍,週轉率 3.49%,當沖比率 45.6%;三大法人賣超 189 張。",
+    "levels": null
+   },
+   {
+    "code": "3450",
+    "name": "聯鈞",
+    "market": "上市",
+    "close": 287.0,
+    "chgPct": 9.96,
+    "volume": 5686,
+    "turnover": 3.9,
+    "dtRatio": 57.2,
+    "surge": 1.52,
+    "pos": 1.0,
+    "instNet": -217,
+    "rank": 4,
+    "score": 79.9,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "漲停",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +9.96%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.5 倍,週轉率 3.90%,當沖比率 57.2%;三大法人賣超 217 張。",
+    "levels": null
+   },
+   {
+    "code": "3029",
+    "name": "零壹",
+    "market": "上市",
+    "close": 171.5,
+    "chgPct": 6.19,
+    "volume": 22143,
+    "turnover": 13.26,
+    "dtRatio": 68.1,
+    "surge": 1.56,
+    "pos": 0.68,
+    "instNet": -1154,
+    "rank": 5,
+    "score": 79.8,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "高週轉",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +6.19%,收盤位於當日區間 68%;成交量為前 4 日均量的 1.6 倍,週轉率 13.26%,當沖比率 68.1%;三大法人賣超 1,154 張。",
+    "levels": null
+   },
+   {
+    "code": "5490",
+    "name": "同亨",
+    "market": "上櫃",
+    "close": 53.0,
+    "chgPct": 4.95,
+    "volume": 17116,
+    "turnover": 17.8,
+    "dtRatio": 61.3,
+    "surge": 3.59,
+    "pos": 0.39,
+    "instNet": -1022,
+    "rank": 6,
+    "score": 79.3,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 3.6 倍",
+     "高週轉",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +4.95%,收盤位於當日區間 39%;成交量為前 4 日均量的 3.6 倍,週轉率 17.80%,當沖比率 61.3%;三大法人賣超 1,022 張。",
+    "levels": null
+   },
+   {
+    "code": "6163",
+    "name": "華電網",
+    "market": "上櫃",
+    "close": 44.3,
+    "chgPct": 8.85,
+    "volume": 11865,
+    "turnover": 7.82,
+    "dtRatio": 57.2,
+    "surge": 1.14,
+    "pos": 0.9,
+    "instNet": -281,
+    "rank": 7,
+    "score": 76.9,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +8.85%,收盤位於當日區間 90%;成交量為前 4 日均量的 1.1 倍,週轉率 7.82%,當沖比率 57.2%;三大法人賣超 281 張。",
+    "levels": null
+   },
+   {
+    "code": "6874",
+    "name": "倍力",
+    "market": "上櫃",
+    "close": 92.0,
+    "chgPct": 7.6,
+    "volume": 2128,
+    "turnover": 8.81,
+    "dtRatio": 67.6,
+    "surge": 0.94,
+    "pos": 0.82,
+    "instNet": -111,
+    "rank": 8,
+    "score": 76.1,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +7.60%,收盤位於當日區間 82%;成交量為前 4 日均量的 0.9 倍,週轉率 8.81%,當沖比率 67.6%;三大法人賣超 111 張。",
+    "levels": null
+   },
+   {
+    "code": "6414",
+    "name": "樺漢",
+    "market": "上市",
+    "close": 365.0,
+    "chgPct": 6.88,
+    "volume": 3311,
+    "turnover": 2.11,
+    "dtRatio": 44.0,
+    "surge": 2.4,
+    "pos": 0.73,
+    "instNet": -514,
+    "rank": 9,
+    "score": 75.6,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 2.4 倍",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +6.88%,收盤位於當日區間 73%;成交量為前 4 日均量的 2.4 倍,週轉率 2.11%,當沖比率 44.0%;三大法人賣超 514 張。",
+    "levels": null
+   },
+   {
+    "code": "8076",
+    "name": "伍豐",
+    "market": "上櫃",
+    "close": 19.9,
+    "chgPct": 3.38,
+    "volume": 5830,
+    "turnover": 2.0,
+    "dtRatio": 49.3,
+    "surge": 6.03,
+    "pos": 0.78,
+    "instNet": -1067,
+    "rank": 10,
+    "score": 75.4,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 6.0 倍",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +3.38%,收盤位於當日區間 78%;成交量為前 4 日均量的 6.0 倍,週轉率 2.00%,當沖比率 49.3%;三大法人賣超 1,067 張。",
+    "levels": null
+   },
+   {
+    "code": "7714",
+    "name": "創泓科技",
+    "market": "上櫃",
+    "close": 235.0,
+    "chgPct": 9.81,
+    "volume": 3555,
+    "turnover": 16.93,
+    "dtRatio": 66.0,
+    "surge": 0.78,
+    "pos": 1.0,
+    "instNet": -76,
+    "rank": 11,
+    "score": 75.2,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "漲停",
+     "高週轉",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +9.81%,收盤位於當日區間 100%;成交量為前 4 日均量的 0.8 倍,週轉率 16.93%,當沖比率 66.0%;三大法人賣超 76 張。",
+    "levels": null
+   },
+   {
+    "code": "3062",
+    "name": "建漢",
+    "market": "上市",
+    "close": 18.5,
+    "chgPct": 4.82,
+    "volume": 5792,
+    "turnover": 1.75,
+    "dtRatio": 40.6,
+    "surge": 6.32,
+    "pos": 0.52,
+    "instNet": -2088,
+    "rank": 12,
+    "score": 74.3,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 6.3 倍",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +4.82%,收盤位於當日區間 52%;成交量為前 4 日均量的 6.3 倍,週轉率 1.75%,當沖比率 40.6%;三大法人賣超 2,088 張。",
+    "levels": null
+   },
+   {
+    "code": "2379",
+    "name": "瑞昱",
+    "market": "上市",
+    "close": 773.0,
+    "chgPct": 9.96,
+    "volume": 9337,
+    "turnover": 1.81,
+    "dtRatio": 29.8,
+    "surge": 1.44,
+    "pos": 1.0,
+    "instNet": -970,
+    "rank": 13,
+    "score": 73.6,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "漲停",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +9.96%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.4 倍,週轉率 1.81%,當沖比率 29.8%;三大法人賣超 970 張。",
+    "levels": null
+   },
+   {
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "上櫃",
+    "close": 96.0,
+    "chgPct": 3.34,
+    "volume": 10334,
+    "turnover": 34.33,
+    "dtRatio": 69.8,
+    "surge": 1.35,
+    "pos": 0.08,
+    "instNet": -985,
+    "rank": 14,
+    "score": 73.0,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "高週轉",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +3.34%,收盤位於當日區間 8%;成交量為前 4 日均量的 1.4 倍,週轉率 34.33%,當沖比率 69.8%;三大法人賣超 985 張。",
+    "levels": null
+   },
+   {
+    "code": "2419",
+    "name": "仲琦",
+    "market": "上市",
+    "close": 24.45,
+    "chgPct": 7.47,
+    "volume": 3187,
+    "turnover": 0.99,
+    "dtRatio": 44.6,
+    "surge": 6.72,
+    "pos": 0.73,
+    "instNet": -344,
+    "rank": 15,
+    "score": 72.9,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 6.7 倍",
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +7.47%,收盤位於當日區間 73%;成交量為前 4 日均量的 6.7 倍,週轉率 0.99%,當沖比率 44.6%;三大法人賣超 344 張。",
+    "levels": null
+   },
+   {
+    "code": "6218",
+    "name": "豪勉",
+    "market": "上櫃",
+    "close": 34.25,
+    "chgPct": 5.87,
+    "volume": 2613,
+    "turnover": 4.07,
+    "dtRatio": 61.9,
+    "surge": 1.11,
+    "pos": 0.6,
+    "instNet": -215,
+    "rank": 16,
+    "score": 72.8,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +5.87%,收盤位於當日區間 60%;成交量為前 4 日均量的 1.1 倍,週轉率 4.07%,當沖比率 61.9%;三大法人賣超 215 張。",
+    "levels": null
+   },
+   {
+    "code": "2480",
+    "name": "敦陽科",
+    "market": "上市",
+    "close": 209.5,
+    "chgPct": 6.89,
+    "volume": 2770,
+    "turnover": 2.6,
+    "dtRatio": 46.3,
+    "surge": 1.67,
+    "pos": 0.9,
+    "instNet": -36,
+    "rank": 17,
+    "score": 71.4,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "當沖熱",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +6.89%,收盤位於當日區間 90%;成交量為前 4 日均量的 1.7 倍,週轉率 2.60%,當沖比率 46.3%;三大法人賣超 36 張。",
+    "levels": null
+   },
+   {
+    "code": "2254",
+    "name": "巨鎧精密-創",
+    "market": "上市",
+    "close": 135.5,
+    "chgPct": 2.26,
+    "volume": 3607,
+    "turnover": 5.64,
+    "dtRatio": 23.7,
+    "surge": 1.53,
+    "pos": 1.0,
+    "instNet": -701,
+    "rank": 18,
+    "score": 70.9,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "法人賣超"
+    ],
+    "reason": "漲跌 +2.26%,收盤位於當日區間 100%;成交量為前 4 日均量的 1.5 倍,週轉率 5.64%,當沖比率 23.7%;三大法人賣超 701 張。",
+    "levels": null
+   },
+   {
+    "code": "4912",
+    "name": "聯德控股-KY",
+    "market": "上市",
+    "close": 87.0,
+    "chgPct": 2.47,
+    "volume": 2653,
+    "turnover": 3.96,
+    "dtRatio": 37.0,
+    "surge": 10.51,
+    "pos": 0.15,
+    "instNet": -968,
+    "rank": 19,
+    "score": 70.4,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 10.5 倍",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +2.47%,收盤位於當日區間 15%;成交量為前 4 日均量的 10.5 倍,週轉率 3.96%,當沖比率 37.0%;三大法人賣超 968 張。",
+    "levels": null
+   },
+   {
+    "code": "2645",
+    "name": "長榮航太",
+    "market": "上市",
+    "close": 173.5,
+    "chgPct": 5.47,
+    "volume": 5395,
+    "turnover": 1.44,
+    "dtRatio": 35.3,
+    "surge": 3.59,
+    "pos": 0.55,
+    "instNet": -774,
+    "rank": 20,
+    "score": 70.0,
+    "thesis": "隔日沖賣壓",
+    "tags": [
+     "爆量 3.6 倍",
+     "法人賣超"
+    ],
+    "reason": "漲跌 +5.47%,收盤位於當日區間 55%;成交量為前 4 日均量的 3.6 倍,週轉率 1.44%,當沖比率 35.3%;三大法人賣超 774 張。",
+    "levels": null
+   }
+  ]
+ },
+ "trustRev": [
+  {
+   "code": "3702",
+   "name": "大聯大",
+   "market": "上市",
+   "close": 86.1,
+   "chgPct": 1.06,
+   "trust10": 70915,
+   "foreign10": -65086,
+   "yoy": 87.0,
+   "vol20": 15146,
+   "rank": 1,
+   "reason": "投信近 10 日買超 70,915 張(外資 -65,086 張);月營收 3 個月平均創 12 個月新高,最新月年增 87.0%。",
+   "chip": {
+    "score": 51.1,
+    "parts": {
+     "inst1": 5.2,
+     "inst5": 12.1,
+     "streak": 9.3,
+     "margin": 6.3,
+     "big": 18.2
+    },
+    "tags": [
+     "投信連買5日"
+    ],
+    "instNet": -1948,
+    "bigPct": 76.41,
+    "bigChg": 0.46,
+    "marginChg": 270
+   }
+  },
+  {
+   "code": "3036",
+   "name": "文曄",
+   "market": "上市",
+   "close": 188.5,
+   "chgPct": -2.84,
+   "trust10": 49658,
+   "foreign10": -43646,
+   "yoy": 101.4,
+   "vol20": 10277,
+   "rank": 2,
+   "reason": "投信近 10 日買超 49,658 張(外資 -43,646 張);月營收 3 個月平均創 12 個月新高,最新月年增 101.4%。",
+   "chip": {
+    "score": 55.5,
+    "parts": {
+     "inst1": 6.8,
+     "inst5": 14.6,
+     "streak": 9.3,
+     "margin": 9.9,
+     "big": 14.9
+    },
+    "tags": [
+     "投信連買5日"
+    ],
+    "instNet": -1012,
+    "bigPct": 79.22,
+    "bigChg": 0.19,
+    "marginChg": -35
+   }
+  },
+  {
+   "code": "3706",
+   "name": "神達",
+   "market": "上市",
+   "close": 69.7,
+   "chgPct": 6.74,
+   "trust10": 30628,
+   "foreign10": -12129,
+   "yoy": 119.1,
+   "vol20": 9224,
+   "rank": 3,
+   "reason": "投信近 10 日買超 30,628 張(外資 -12,129 張);月營收 3 個月平均創 12 個月新高,最新月年增 119.1%。",
+   "chip": {
+    "score": 82.2,
+    "parts": {
+     "inst1": 22.3,
+     "inst5": 23.3,
+     "streak": 8.6,
+     "margin": 12.4,
+     "big": 15.6
+    },
+    "tags": [
+     "投信連買4日"
+    ],
+    "instNet": 4993,
+    "bigPct": 52.65,
+    "bigChg": 0.25,
+    "marginChg": -247
+   }
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "market": "上市",
+   "close": 103.5,
+   "chgPct": 1.97,
+   "trust10": 27110,
+   "foreign10": -38871,
+   "yoy": 253.7,
+   "vol20": 72052,
+   "rank": 4,
+   "reason": "投信近 10 日買超 27,110 張(外資 -38,871 張);月營收 3 個月平均創 12 個月新高,最新月年增 253.7%。",
+   "chip": {
+    "score": 54.7,
+    "parts": {
+     "inst1": 16.3,
+     "inst5": 9.5,
+     "streak": 3.2,
+     "margin": 10.7,
+     "big": 15.0
+    },
+    "tags": [],
+    "instNet": 8865,
+    "bigPct": 63.16,
+    "bigChg": 0.2,
+    "marginChg": -681
+   }
+  },
+  {
+   "code": "6285",
+   "name": "啟碁",
+   "market": "上市",
+   "close": 277.0,
+   "chgPct": 9.92,
+   "trust10": 25474,
+   "foreign10": 13159,
+   "yoy": 98.2,
+   "vol20": 24326,
+   "rank": 5,
+   "reason": "投信近 10 日買超 25,474 張(外資 +13,159 張);月營收 3 個月平均創 12 個月新高,最新月年增 98.2%。",
+   "chip": {
+    "score": 88.4,
+    "parts": {
+     "inst1": 23.2,
+     "inst5": 23.4,
+     "streak": 9.9,
+     "margin": 6.9,
+     "big": 25.0
+    },
+    "tags": [
+     "投信連買5日",
+     "外資連買3日",
+     "大戶增持"
+    ],
+    "instNet": 14972,
+    "bigPct": 57.26,
+    "bigChg": 2.25,
+    "marginChg": 281
+   }
+  },
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "market": "上市",
+   "close": 228.0,
+   "chgPct": 2.47,
+   "trust10": 21828,
+   "foreign10": 20773,
+   "yoy": 49.3,
+   "vol20": 37672,
+   "rank": 6,
+   "reason": "投信近 10 日買超 21,828 張(外資 +20,773 張);月營收 3 個月平均創 12 個月新高,最新月年增 49.3%。",
+   "chip": {
+    "score": 76.8,
+    "parts": {
+     "inst1": 20.4,
+     "inst5": 23.2,
+     "streak": 8.6,
+     "margin": 11.4,
+     "big": 13.2
+    },
+    "tags": [
+     "投信連買4日"
+    ],
+    "instNet": 8424,
+    "bigPct": 66.38,
+    "bigChg": 0.06,
+    "marginChg": -407
+   }
+  },
+  {
+   "code": "2376",
+   "name": "技嘉",
+   "market": "上市",
+   "close": 238.0,
+   "chgPct": 0.0,
+   "trust10": 16659,
+   "foreign10": -7861,
+   "yoy": 104.9,
+   "vol20": 10055,
+   "rank": 7,
+   "reason": "投信近 10 日買超 16,659 張(外資 -7,861 張);月營收 3 個月平均創 12 個月新高,最新月年增 104.9%。",
+   "chip": {
+    "score": 63.5,
+    "parts": {
+     "inst1": 14.3,
+     "inst5": 18.3,
+     "streak": 9.3,
+     "margin": 6.2,
+     "big": 15.4
+    },
+    "tags": [
+     "投信連買5日"
+    ],
+    "instNet": 1005,
+    "bigPct": 64.98,
+    "bigChg": 0.23,
+    "marginChg": 148
+   }
+  },
+  {
+   "code": "2301",
+   "name": "光寶科",
+   "market": "上市",
+   "close": 215.5,
+   "chgPct": 2.13,
+   "trust10": 16491,
+   "foreign10": -9683,
+   "yoy": 54.5,
+   "vol20": 16053,
+   "rank": 8,
+   "reason": "投信近 10 日買超 16,491 張(外資 -9,683 張);月營收 3 個月平均創 12 個月新高,最新月年增 54.5%。",
+   "chip": {
+    "score": 60.7,
+    "parts": {
+     "inst1": 12.5,
+     "inst5": 18.5,
+     "streak": 8.6,
+     "margin": 7.2,
+     "big": 13.9
+    },
+    "tags": [
+     "投信連買4日"
+    ],
+    "instNet": 573,
+    "bigPct": 74.02,
+    "bigChg": 0.11,
+    "marginChg": 77
+   }
+  },
+  {
+   "code": "2408",
+   "name": "南亞科",
+   "market": "上市",
+   "close": 299.5,
+   "chgPct": 3.63,
+   "trust10": 15831,
+   "foreign10": -30360,
+   "yoy": 365.4,
+   "vol20": 42260,
+   "rank": 9,
+   "reason": "投信近 10 日買超 15,831 張(外資 -30,360 張);月營收 3 個月平均創 12 個月新高,最新月年增 365.4%。",
+   "chip": {
+    "score": 57.1,
+    "parts": {
+     "inst1": 15.2,
+     "inst5": 7.5,
+     "streak": 8.6,
+     "margin": 12.2,
+     "big": 13.6
+    },
+    "tags": [
+     "投信連買4日"
+    ],
+    "instNet": 4007,
+    "bigPct": 77.81,
+    "bigChg": 0.09,
+    "marginChg": -802
+   }
+  },
+  {
+   "code": "6669",
+   "name": "緯穎",
+   "market": "上市",
+   "close": 1675.0,
+   "chgPct": 4.69,
+   "trust10": 14693,
+   "foreign10": -11215,
+   "yoy": 77.1,
+   "vol20": 5066,
+   "rank": 10,
+   "reason": "投信近 10 日買超 14,693 張(外資 -11,215 張);月營收 3 個月平均創 12 個月新高,最新月年增 77.1%。",
+   "chip": {
+    "score": 71.2,
+    "parts": {
+     "inst1": 17.6,
+     "inst5": 16.5,
+     "streak": 9.3,
+     "margin": 13.3,
+     "big": 14.5
+    },
+    "tags": [
+     "投信連買5日"
+    ],
+    "instNet": 864,
+    "bigPct": 64.63,
+    "bigChg": 0.16,
+    "marginChg": -159
+   }
+  }
+ ],
+ "foreignON": [
+  {
+   "code": "6166",
+   "name": "凌華",
+   "market": "上市",
+   "close": 139.5,
+   "chgPct": 9.84,
+   "foreignLots": 1803,
+   "foreignPct": 12.7,
+   "surge": 6.68,
+   "rank": 1
+  },
+  {
+   "code": "3596",
+   "name": "智易",
+   "market": "上市",
+   "close": 172.5,
+   "chgPct": 9.87,
+   "foreignLots": 1291,
+   "foreignPct": 20.6,
+   "surge": 4.75,
+   "rank": 2
+  },
+  {
+   "code": "3227",
+   "name": "原相",
+   "market": "上櫃",
+   "close": 208.0,
+   "chgPct": 8.9,
+   "foreignLots": 788,
+   "foreignPct": 17.3,
+   "surge": 4.46,
+   "rank": 3
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "market": "上市",
+   "close": 121.0,
+   "chgPct": 10.0,
+   "foreignLots": 977,
+   "foreignPct": 11.0,
+   "surge": 3.93,
+   "rank": 4
+  },
+  {
+   "code": "5388",
+   "name": "中磊",
+   "market": "上市",
+   "close": 84.8,
+   "chgPct": 9.99,
+   "foreignLots": 1364,
+   "foreignPct": 12.9,
+   "surge": 3.75,
+   "rank": 5
+  },
+  {
+   "code": "4576",
+   "name": "大銀微系統",
+   "market": "上市",
+   "close": 311.0,
+   "chgPct": 7.99,
+   "foreignLots": 2033,
+   "foreignPct": 11.6,
+   "surge": 3.47,
+   "rank": 6
+  },
+  {
+   "code": "4915",
+   "name": "致伸",
+   "market": "上市",
+   "close": 45.05,
+   "chgPct": 4.28,
+   "foreignLots": 4665,
+   "foreignPct": 47.7,
+   "surge": 2.79,
+   "rank": 7
+  },
+  {
+   "code": "2605",
+   "name": "新興",
+   "market": "上市",
+   "close": 32.35,
+   "chgPct": 8.56,
+   "foreignLots": 1896,
+   "foreignPct": 30.0,
+   "surge": 2.78,
+   "rank": 8
+  },
+  {
+   "code": "6285",
+   "name": "啟碁",
+   "market": "上市",
+   "close": 277.0,
+   "chgPct": 9.92,
+   "foreignLots": 8679,
+   "foreignPct": 17.5,
+   "surge": 2.17,
+   "rank": 9
+  },
+  {
+   "code": "3703",
+   "name": "欣陸",
+   "market": "上市",
+   "close": 23.1,
+   "chgPct": 6.21,
+   "foreignLots": 722,
+   "foreignPct": 33.5,
+   "surge": 2.14,
+   "rank": 10
+  }
+ ],
+ "alt": {
+  "alt1": [
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "market": "上市",
+    "close": 277.0,
+    "chgPct": 9.92,
+    "trust10": 25474,
+    "foreign10": 13160,
+    "yoy": 98.2,
+    "ret60": 18.4,
+    "rank": 1
+   },
+   {
+    "code": "2049",
+    "name": "上銀",
+    "market": "上市",
+    "close": 382.5,
+    "chgPct": 9.91,
+    "trust10": 4822,
+    "foreign10": 241,
+    "yoy": 33.0,
+    "ret60": 14.5,
+    "rank": 2
+   },
+   {
+    "code": "8069",
+    "name": "元太",
+    "market": "上櫃",
+    "close": 146.0,
+    "chgPct": 6.18,
+    "trust10": 4039,
+    "foreign10": 9620,
+    "yoy": 61.8,
+    "ret60": 1.0,
+    "rank": 3
+   },
+   {
+    "code": "2006",
+    "name": "東和鋼鐵",
+    "market": "上市",
+    "close": 87.9,
+    "chgPct": 0.92,
+    "trust10": 2971,
+    "foreign10": 40,
+    "yoy": 34.3,
+    "ret60": 2.8,
+    "rank": 4
+   },
+   {
+    "code": "9933",
+    "name": "中鼎",
+    "market": "上市",
+    "close": 59.7,
+    "chgPct": 4.92,
+    "trust10": 2522,
+    "foreign10": 10192,
+    "yoy": 20.8,
+    "ret60": 44.4,
+    "rank": 5
+   },
+   {
+    "code": "2464",
+    "name": "盟立",
+    "market": "上市",
+    "close": 195.5,
+    "chgPct": -1.51,
+    "trust10": 1810,
+    "foreign10": 1230,
+    "yoy": 109.9,
+    "ret60": 1.6,
+    "rank": 6
+   },
+   {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "上市",
+    "close": 1290.0,
+    "chgPct": 5.31,
+    "trust10": 999,
+    "foreign10": 969,
+    "yoy": 102.0,
+    "ret60": 12.2,
+    "rank": 7
+   },
+   {
+    "code": "8415",
+    "name": "大國鋼",
+    "market": "上櫃",
+    "close": 52.9,
+    "chgPct": 1.34,
+    "trust10": 968,
+    "foreign10": 2428,
+    "yoy": 60.4,
+    "ret60": 51.1,
+    "rank": 8
+   },
+   {
+    "code": "6526",
+    "name": "達發",
+    "market": "上市",
+    "close": 841.0,
+    "chgPct": 9.93,
+    "trust10": 924,
+    "foreign10": 258,
+    "yoy": 58.6,
+    "ret60": 16.2,
+    "rank": 9
+   },
+   {
+    "code": "8234",
+    "name": "新漢",
+    "market": "上櫃",
+    "close": 82.8,
+    "chgPct": 5.61,
+    "trust10": 334,
+    "foreign10": 1239,
+    "yoy": 95.5,
+    "ret60": 32.5,
+    "rank": 10
+   }
+  ],
+  "alt3": [
+   {
+    "code": "3105",
+    "name": "穩懋",
+    "market": "上櫃",
+    "close": 579.0,
+    "chgPct": -1.19,
+    "trust10": 13800,
+    "foreign10": -15150,
+    "yoy": 29.8,
+    "ret60": 18.0,
+    "rank": 1
+   },
+   {
+    "code": "1232",
+    "name": "大統益",
+    "market": "上市",
+    "close": 181.0,
+    "chgPct": 2.55,
+    "trust10": 1366,
+    "foreign10": -165,
+    "yoy": 42.0,
+    "ret60": 17.2,
+    "rank": 2
+   },
+   {
+    "code": "1210",
+    "name": "大成",
+    "market": "上市",
+    "close": 52.0,
+    "chgPct": -0.76,
+    "trust10": 1342,
+    "foreign10": 1842,
+    "yoy": 12.1,
+    "ret60": -1.0,
+    "rank": 3
+   },
+   {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "上市",
+    "close": 1290.0,
+    "chgPct": 5.31,
+    "trust10": 999,
+    "foreign10": 969,
+    "yoy": 102.0,
+    "ret60": 12.2,
+    "rank": 4
+   },
+   {
+    "code": "3029",
+    "name": "零壹",
+    "market": "上市",
+    "close": 171.5,
+    "chgPct": 6.19,
+    "trust10": 957,
+    "foreign10": -287,
+    "yoy": 120.0,
+    "ret60": 41.7,
+    "rank": 5
+   },
+   {
+    "code": "2207",
+    "name": "和泰車",
+    "market": "上市",
+    "close": 563.0,
+    "chgPct": 1.08,
+    "trust10": 568,
+    "foreign10": 367,
+    "yoy": 36.5,
+    "ret60": 7.6,
+    "rank": 6
+   },
+   {
+    "code": "6782",
+    "name": "視陽",
+    "market": "上市",
+    "close": 338.0,
+    "chgPct": -2.45,
+    "trust10": 320,
+    "foreign10": 622,
+    "yoy": 55.6,
+    "ret60": 36.3,
+    "rank": 7
+   },
+   {
+    "code": "6670",
+    "name": "復盛應用",
+    "market": "上市",
+    "close": 292.0,
+    "chgPct": 0.0,
+    "trust10": 265,
+    "foreign10": 1010,
+    "yoy": 20.5,
+    "ret60": 7.2,
+    "rank": 8
+   },
+   {
+    "code": "4576",
+    "name": "大銀微系統",
+    "market": "上市",
+    "close": 311.0,
+    "chgPct": 7.99,
+    "trust10": 101,
+    "foreign10": 5183,
+    "yoy": 84.1,
+    "ret60": 33.2,
+    "rank": 9
+   },
+   {
+    "code": "3715",
+    "name": "定穎投控",
+    "market": "上市",
+    "close": 155.5,
+    "chgPct": -3.12,
+    "trust10": 5,
+    "foreign10": -11010,
+    "yoy": 122.3,
+    "ret60": 31.2,
+    "rank": 10
+   }
+  ]
+ }
+}
